@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 
 export default function useTheme() {
   const [theme, setTheme] = useState(
-    () => document.documentElement.getAttribute("data-theme") || "dark"
+    () => document.documentElement.getAttribute("data-theme") || "light"
   );
 
   useEffect(() => {
